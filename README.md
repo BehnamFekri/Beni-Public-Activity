@@ -1,38 +1,44 @@
 # Beni-Public-Activity
 
-Public activity log and portfolio updates by **Behnam Fekri**.
+A sanitized public activity log and portfolio record by **Behnam Fekri**.
 
-This repository keeps a clean, public record of non-sensitive work, milestones and progress for resume and GitHub presence.
+This repository records genuine, public-facing project milestones and documentation work. It is intended to provide useful context for a professional portfolio without exposing private project internals.
 
 ## Purpose
-- Show ongoing activity
-- Document public-facing milestones
-- Keep GitHub profile active and professional
+
+- Record real public milestones and portfolio maintenance.
+- Summarize selected work at a high level.
+- Keep project status and public links understandable.
+- Separate public achievements from private implementation details.
 
 ## Structure
 
-- `activity/` ← Short public updates
-- `milestones/` ← Important achievements
-- `portfolio/` ← Selected public projects overview
+- `activity/` — dated monthly summaries of non-sensitive activity.
+- `milestones/` — selected achievements with evidence and dates.
+- `portfolio/` — current public project overview.
 
----
+## Publication Rules
 
-## Security Rules (Strict)
+Only genuine work and verifiable milestones are recorded. Activity is not backdated or fabricated to manipulate contribution history.
 
-**This repository must NEVER contain sensitive information.**
+Never publish:
 
-Absolutely forbidden:
-- Passwords
-- Tokens
-- API Keys
-- Secrets
-- Authentication credentials
-- Private source code
-- Confidential project details
-- Any other security-related information
+- Passwords, tokens, API keys, credentials, signing keys or secrets.
+- Private source code, private APKs, internal repository paths or confidential project details.
+- Patient, employee, customer, hospital or production data.
+- Private screenshots, logs, database contents or operational identifiers.
+- Claims of a successful build, test, release or deployment without evidence.
 
-Only non-sensitive summaries and public achievements are allowed.
+Private projects may be described only in broad, non-sensitive terms when appropriate. Do not disclose their names, architecture, endpoints, implementation details or internal status unless explicitly approved for public disclosure.
 
----
+## Related Public Repositories
 
-**Note:** Sensitive code, private APKs and internal details live only in the private repositories.
+- [BeniTTS-Updates](https://github.com/BehnamFekri/BeniTTS-Updates)
+- [Offline Persian TTS Android](https://github.com/BehnamFekri/offline-tts-android)
+- [SQL Server DBA Toolkit](https://github.com/BehnamFekri/sql-server-dba-toolkit)
+- [Hospital BI Dashboard](https://github.com/BehnamFekri/hospital-bi-dashboard)
+- [n8n Automation Lab](https://github.com/BehnamFekri/n8n-automation-lab)
+
+## Security
+
+Sensitive source code, private APKs, credentials and internal details remain outside this public repository. Public summaries must be reviewed for privacy before publication.
